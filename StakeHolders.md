@@ -1,4 +1,7 @@
 # **Stakeholders Internos**
+
+Stakeholders são todas as pessoas ou entidades com interesse direto ou indireto em um projeto ou empresa. Eles podem influenciar ou ser impactados pelos resultados, e incluem tanto participantes internos (como equipe e gestores) quanto externos (como clientes e parceiros).
+
 ## 1. Equipe de Desenvolvimento
 
 ### _Descrição_:

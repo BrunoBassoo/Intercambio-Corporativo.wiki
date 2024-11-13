@@ -1,0 +1,7 @@
+# COORPORATRAVEL: INTERCÂMBIO CORPORATIVO
+
+O Coorporatravel é uma solução para facilitar intercâmbios corporativos, centralizando o contato com agências de viagem, hospedagem e turismo. A empresa contratante tem um único ponto de pagamento e recebe um cronograma completo para a experiência. O projeto promove adaptação rápida a mudanças e garantia de qualidade por meio de testes automatizados, envolvendo vários stakeholders (internos e externos) e possui regras de negócio específicas, como a necessidade de documentos válidos e requisitos mínimos para intercâmbios. Cada etapa é organizada em processos separados, como pagamento, hospedagem e turismo, com histórias de usuário para cada tipo de fornecedor envolvido.
+
+![pagina inical](https://github.com/BrunoBassoo/Intercambio-Corporativo/blob/main/imagens/1.png)
+
+Atráves de alguns [fluxogramas](https://github.com/BrunoBassoo/Intercambio-Corporativo?tab=readme-ov-file#-fluxograma-do-projeto), é notório o funcionamento do nosso site, desde o momento em que a empresa começa a sua busca por localidade até o pagamento.

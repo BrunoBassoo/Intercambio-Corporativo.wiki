@@ -6,6 +6,8 @@ O Coorporatravel é uma solução para facilitar intercâmbios corporativos, cen
 
 Atráves de alguns [fluxogramas](https://github.com/BrunoBassoo/Intercambio-Corporativo?tab=readme-ov-file#-fluxograma-do-projeto), é notório o funcionamento do nosso site, desde o momento em que a empresa começa a sua busca por localidade até o pagamento. Também possui o Modelo de Software na qual utilizamos o modelo ágil Extreme Programming (XP) devido a várias razões que se alinham perfeitamente com as necessidades e características deste tipo de iniciativa.
  
+##
+
 Após isso, falamos sobre os Stakeholders do nosso projeto que basicamente são divididos em duas partes, internos e externos.
 Os Stakeholders internos são:
 
@@ -22,3 +24,7 @@ E os Externos:
 * Parceiros Estratégicos
 
 Para saber mais sobre cada um deles especificamente, acesse o link: [StakeHolders](https://github.com/BrunoBassoo/Intercambio-Corporativo?tab=readme-ov-file#-stakeholders)
+
+## 
+
+Entrando mais nos conceitos de Engenharia de Software

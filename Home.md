@@ -18,4 +18,11 @@ Na Coorporatravel, nossa missão é ser o parceiro estratégico da sua empresa, 
 
 Transforme o futuro de sua empresa. Confie na Coorporatravel para proporcionar aos seus colaboradores uma experiência de intercâmbio única, que trará resultados positivos para sua empresa.
 
+### Equipa desenvolvedora:
+
+* Bruno Arthur Basso Silva
+* Gabriela Molina Ciocci
+* Guilherme B de Albuquerque
+* Nathan Vespasiano Fonseca
+
 ### Coorporatravel, seu parceiro estratégico para o sucesso do intercâmbio corporativo!

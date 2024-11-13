@@ -27,4 +27,10 @@ Para saber mais sobre cada um deles especificamente, acesse o link: [StakeHolder
 
 ## 
 
-Entrando mais nos conceitos de Engenharia de Software
+Entrando mais nos conceitos de Engenharia de Software, é necessário entender os requisitos do negócio para separamos o que são os requisitos funcionais e não funcionais do nosso negócio. Para isso, acesse a página #LINK DA PAGINA REQUISITO.
+
+Debatemos também sobre as regras de negócio do projeto afim de entender a importância de cada passo do funcionamento.
+#LINK DA PAGINA REGRAS DE NEGOCIO#
+
+## 
+
